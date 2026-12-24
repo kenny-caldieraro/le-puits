@@ -1,0 +1,24 @@
+# Le Puits
+
+> Une ville de cent niveaux, enterrée depuis 212 ans. Gérez, choisissez, découvrez pourquoi personne n'est sorti. Jeu mobile en français, sans publicité.
+
+## Le Puits, c'est quoi ?
+Un jeu de gestion et de survie pour téléphone, avec une vraie histoire. Vous veillez sur une ville souterraine de cent niveaux : les gens, la lumière, l'eau, les vivres, et des décisions qui ont des suites.
+
+## Est-ce gratuit ?
+Les chapitres 1 et 2 sont gratuits, en entier. Ensuite, un seul achat de 6,99 € ouvre tout le jeu, à vie : les huit autres chapitres, le mode sans fin et le défi du jour.
+
+## Y a-t-il de la publicité ou des minuteurs à payer ?
+Non. Ni publicité, ni abonnement, ni attente à racheter. Le jeu ne contient qu'un seul achat.
+
+## Faut-il une connexion ?
+Seulement pour l'achat. Le reste se joue sans réseau, même au fond d'un puits.
+
+## Que deviennent mes données ?
+Rien, il n'y en a pas. Pas de compte, pas de mesure d'audience, et la partie reste sur votre téléphone.
+
+## À partir de quel âge ?
+Plutôt à partir de 12 ans. L'histoire parle de maladie, de deuil et de mensonge, sans rien montrer de violent.
+
+- Site : https://kenny-caldieraro.github.io/le-puits/
+- Contact : contact@webplayground.fr
